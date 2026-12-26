@@ -1,13 +1,3 @@
- <p align="center">
-  <img src="avi-ascii.svg" alt="Animated ASCII portrait of Shivam" width="420">
-</p>
-
-<div align="center">
-
-<p align="center">
-  <img src="wordmark.svg" alt="SHIVAM animated wordmark" width="480">
-</p>
-
 # Hi, I'm Shivam 👋
 
 ### Aspiring Software Developer | Java & Full-Stack Development
@@ -15,16 +5,12 @@
 Building projects, solving problems, and learning something new every day.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shivam-kumar-47b3a9367/)
-[![GitHub](https://img.shields.io/badge/GitHub-Shivams--git-181717?style=for-the-badge&logo=github)](https://github.com/Shivams-git)
-
-</div>
 
 ---
 
 ## 👨‍💻 About Me
 
 - 🌱 Currently learning **Java, Spring Boot and Full-Stack Development**.
-- 🔭 Working on **DevConnect**, a Spring Boot and PostgreSQL project.
 - 💻 Practising **Data Structures and Algorithms**.
 - 🚀 Exploring backend development and the MERN stack.
 - 🎯 Focused on becoming a better software developer through consistent practice.
@@ -50,6 +36,7 @@ Building projects, solving problems, and learning something new every day.
 ### Database & Tools
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
@@ -71,20 +58,22 @@ A backend-focused application built using Java and Spring Boot, with PostgreSQL 
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="contrib-heatmap.svg" alt="Shivam's GitHub contribution graph" width="100%">
+  <img src="./contrib-heatmap.svg" alt="Shivam's GitHub contribution graph" width="100%">
 </p>
 
 ---
 
 ## 🤝 Connect With Me
 
-- LinkedIn: [Shivam Kumar](https://www.linkedin.com/in/shivam-kumar-47b3a9367/)
-- GitHub: [@Shivams-git](https://github.com/Shivams-git)
+- **LinkedIn:** [Shivam Kumar](https://www.linkedin.com/in/shivam-kumar-47b3a9367/)
+- **Email:** [shivam2025pro@gmail.com](mailto:shivam2025pro@gmail.com)
 
 ---
 
-<div align="center">
+<p align="center">
+  <img src="./wordmark.svg" alt="SHIVAM animated wordmark" width="260">
+</p>
 
-*Always learning. Always building. Always improving.* ✨
-
-</div>
+<p align="center">
+  <i>Always learning. Always building. Always improving.</i> ✨
+</p>
